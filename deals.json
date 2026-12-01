@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T06:30:45.509Z",
+  "lastUpdated": "2026-12-01T14:34:33.910Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,125 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "[GIVEAWAY] RackNerd's Massive Christmas 2026 Giveaway Has Started! Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE! Get a 1GB VPS for Only $15.98/YEAR!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Happy Holidays!  RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS system...",
+      "url": "https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/",
+      "date": "2026-12-01T12:00:01.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
+      "title": "[CYBER MONDAY] CloudServer's Dollar-a-Month VPS Deals in LA and NY are Still Available&#8230;But For How Much Longer?!?",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "CloudServer is digging deep to offer great value this Black Friday!  Get a 1GB VPS for only $11.99/year on annual contract!  2GB and 4GB are...",
+      "url": "https://lowendbox.com/blog/cyber-monday-cloudservers-dollar-a-month-vps-deals-in-la-and-ny-are-still-available-but-for-how-much-longer/",
+      "date": "2026-11-30T20:00:57.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-3",
+      "provider": "LowEndBox Community",
+      "title": "[CYBERT MONDAY] The Venus Host's Crystal Clear Deal is Still Available!  Great Deal on Shared Hosting!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "The Venus Host has launched their Crystal Clear Annual Deal.  Get 2 months free on annual signup...or pay month to month if you prefer.  The...",
+      "url": "https://lowendbox.com/blog/cybert-monday-the-venus-hosts-crystal-clear-deal-is-still-available-great-deal-on-shared-hosting/",
+      "date": "2026-11-30T19:00:44.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-4",
+      "provider": "LowEndBox Community",
+      "title": "[CYBER MONDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Black Friday keeps on rolling and if you've been waiting for a deep value, then HostSailor is here for you!  They're offering 70% OFF AMD EP...",
+      "url": "https://lowendbox.com/blog/cyber-monday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too/",
+      "date": "2026-11-30T17:00:32.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-5",
+      "provider": "LowEndBox Community",
+      "title": "[CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "RackNerd's amazing offers - and giveaways - from Black Friday are still available.  Don't miss out!\nThe post [CYBER MONDAY] RackNerd Deals S...",
+      "url": "https://lowendbox.com/blog/cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways/",
+      "date": "2026-11-30T15:00:13.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-6",
+      "provider": "LowEndBox Community",
+      "title": "[CYBER MONDAY] HostNamaste Cyber Monday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "If you didn't jump on HostNamaste's Black Friday offerings, I have great news for you...they're still available for Cyber Monday!  HostNamas...",
+      "url": "https://lowendbox.com/blog/cyber-monday-hostnamaste-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
+      "date": "2026-11-30T14:00:38.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-7",
+      "provider": "LowEndBox Community",
+      "title": "[CYBER MONDAY] We Told You This Would Be Good: Clouvider has Dirt Cheap Dedicated Servers to Get This Party Started!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Clouvider has a pet octopus and that deep sea beastie is notorious for snatching all their best deals and holding them tight.  But this year...",
+      "url": "https://lowendbox.com/blog/cyber-monday-we-told-you-this-would-be-good-clouvider-has-dirt-cheap-dedicated-servers-to-get-this-party-started/",
+      "date": "2026-11-30T13:00:51.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-8",
+      "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] Get a Cheap VPS in One of Seven Cities from Infrawire!  Hong Kong, Paris, Istanbul, London Amsterdam, New Jersey, and Frankfurt!",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] FiberState MEGA SALE is ON FIRE - Big Bandwidth Dedicated Servers and a BIG PRIZE Giveaway!",
       "category": "Live Deal",
@@ -188,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE!  Wow!",
       "category": "Live Deal",
@@ -205,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] RackGenius Deal 3 of 3: Get a 2GB VPS with Dedicated Cores in Michigan!",
       "category": "Live Deal",
@@ -222,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] Get Cheap Mail Hosting from MailAfiniti!",
       "category": "Live Deal",
@@ -236,125 +355,6 @@
       "summary": "MailAfiniti is managed business email hosting for your own domains.  Get 50% off your first year: only $12/mailbox/year!\nThe post [BLACK FRI...",
       "url": "https://lowendbox.com/blog/black-friday-get-cheap-mail-hosting-from-mailafiniti/",
       "date": "2026-11-29T14:00:12.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-6",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] ServerCrate's Black Friday Sale is Live!  Save 30% on Your Backups!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "Back in September we shared pricing on ServerCrate's backup service, and then we walked through trying out the service. And now they've laun...",
-      "url": "https://lowendbox.com/blog/black-friday-servercrates-black-friday-sale-is-live-save-30-on-your-backups/",
-      "date": "2026-11-28T22:00:41.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-7",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] PomeloHost has Great Deals on VPS Systems in Boca Raton, Florida! 8 GB for $5/Month, 16 GB for $8/Month!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "We don't see many offers in Florida, much less during Black Friday.  But Pomelo Host is here with some great deals that are worth looking at...",
-      "url": "https://lowendbox.com/blog/black-friday-pomelohost-has-great-deals-on-vps-systems-in-boca-raton-florida/",
-      "date": "2026-11-28T21:00:30.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-8",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] NameCrane Launches Crates! Cheap Storage That Speaks SFTP/Rsync/Borg/Restic/WebDAV/and More!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "NameCrane just dropped an announcement on LowEndTalk today that they're launching Crates, a fantastic new storage service: \"Meet Crates: rem...",
-      "url": "https://lowendbox.com/blog/black-friday-namecrane-launches-crates-cheap-storage-that-speaks-sftp-rsync-borg-restic-webdav-and-more/",
-      "date": "2026-11-28T20:25:52.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-9",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] Host IT Smart has Great Deals on Shared and VPS Hosting in India!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "If you're looking for hosting in India, Host IT Smart is worth a look.  And with their Black Friday prices, they're worth a second look!\nThe...",
-      "url": "https://lowendbox.com/blog/black-friday-host-it-smart-has-great-deals-on-shared-and-vps-hosting-in-india/",
-      "date": "2026-11-28T18:00:40.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-10",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] Win $100 from Jon Biloh on LowEndTalk!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "This Black Friday, the owner of LowEndTalk, ServerVerify, and LowEndBox, Jon Biloh, is giving away $500 to our community members!  Now throu...",
-      "url": "https://lowendbox.com/blog/black-friday-win-100-from-jon-biloh-on-lowendtalk/",
-      "date": "2026-11-28T17:00:10.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-11",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] Zenlayer has Cheap Dedicated Servers in Miami, Ho Chi Minh City, Los Angeles, Frankfurt, Singapore, and London!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "What's better than a Black Friday dedicated server?  When it's in less-common geography that might just be in your back door.  Near you and ...",
-      "url": "https://lowendbox.com/blog/black-friday-zenlayer-has-cheap-dedicated-servers-in-miami-ho-chi-minh-city-los-angeles-frankfurt-singapore-and-london/",
-      "date": "2026-11-28T16:00:28.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] RackGenius Deal 2 of 3: Get a 4GB VPS for $4.38/Month in Michigan!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "RackGenius deal 2 of 3 is here!  Get a 4GB VPS for only $4.38/month in Grand Rapids, Michigan or Detroit, Michigan.\nThe post [BLACK FRIDAY] ...",
-      "url": "https://lowendbox.com/blog/black-friday-rackgenius-deal-2-of-3-get-a-4gb-vps-for-4-38-month-in-michigan/",
-      "date": "2026-11-28T15:00:11.000Z",
       "verified": false
     }
   ]
