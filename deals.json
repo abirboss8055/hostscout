@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T23:57:28.987Z",
+  "lastUpdated": "2026-12-04T13:18:37.834Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,23 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY!  Big Bandwidth, Too!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Welcome, HostCry!  They're a Pakistan-based hosting provider who's been in business since 2017, providing a wide range of hosting and domain...",
+      "url": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
+      "date": "2026-12-04T12:00:54.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
       "title": "The NSA Says Move to Post-Quantum Cryptography NOW!  Update Your sshd_config ASAP!",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +188,7 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-3",
       "provider": "LowEndBox Community",
       "title": "UGREEN DH2300 Review: Little NAS Unit That Delivers What It Promises",
       "category": "Live Deal",
@@ -188,7 +205,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-4",
       "provider": "LowEndBox Community",
       "title": "[GIVEAWAY] RackNerd's Massive Christmas 2026 Giveaway Has Started! Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE! Get a 1GB VPS for Only $15.98/YEAR!",
       "category": "Live Deal",
@@ -205,7 +222,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-5",
       "provider": "LowEndBox Community",
       "title": "[CYBER MONDAY] CloudServer's Dollar-a-Month VPS Deals in LA and NY are Still Available&#8230;But For How Much Longer?!?",
       "category": "Live Deal",
@@ -222,7 +239,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-6",
       "provider": "LowEndBox Community",
       "title": "[CYBER MONDAY] The Venus Host's Crystal Clear Deal is Still Available!  Great Deal on Shared Hosting!",
       "category": "Live Deal",
@@ -239,7 +256,7 @@
       "verified": false
     },
     {
-      "id": "leb-6",
+      "id": "leb-7",
       "provider": "LowEndBox Community",
       "title": "[CYBER MONDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
       "category": "Live Deal",
@@ -256,7 +273,7 @@
       "verified": false
     },
     {
-      "id": "leb-7",
+      "id": "leb-8",
       "provider": "LowEndBox Community",
       "title": "[CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways!",
       "category": "Live Deal",
@@ -273,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-8",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "[CYBER MONDAY] HostNamaste Cyber Monday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
       "category": "Live Deal",
@@ -290,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-9",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "[CYBER MONDAY] We Told You This Would Be Good: Clouvider has Dirt Cheap Dedicated Servers to Get This Party Started!",
       "category": "Live Deal",
@@ -307,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-10",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] Get a Cheap VPS in One of Seven Cities from Infrawire!  Hong Kong, Paris, Istanbul, London Amsterdam, New Jersey, and Frankfurt!",
       "category": "Live Deal",
@@ -324,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-11",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "[BLACK FRIDAY] FiberState MEGA SALE is ON FIRE - Big Bandwidth Dedicated Servers and a BIG PRIZE Giveaway!",
       "category": "Live Deal",
@@ -338,23 +355,6 @@
       "summary": "FiberState has 🔥HOT🔥 dedicated server offers for you this Black Friday!  Plus they're giving away some amazing prizes, including a Nintend...",
       "url": "https://lowendbox.com/blog/black-friday-fiberstate-mega-sale-is-on-fire-big-bandwidth-dedicated-servers-and-a-big-prize-giveaway/",
       "date": "2026-11-29T18:24:59.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "[BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE!  Wow!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "$20/year for a VPS is a great price for a VPS anywhere, but when it's in a hard-to-find geography like Japan or Hong Kong...wow!  Black Frid...",
-      "url": "https://lowendbox.com/blog/black-friday-starry-network-has-a-special-20-year-vps-offer-in-japan-hong-kong-and-more-wow/",
-      "date": "2026-11-29T17:00:21.000Z",
       "verified": false
     }
   ]
