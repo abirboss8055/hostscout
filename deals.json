@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T11:54:43.972Z",
+  "lastUpdated": "2026-12-14T12:42:29.221Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,40 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "I Heard a Rumor About Godlike.Host - Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Godlike.Host is back with some great pricing for our readers.  You'll need our special coupon code to get these deals!  And be aware: they'r...",
+      "url": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
+      "date": "2026-12-14T12:00:28.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
+      "title": "ServerHost's OpenClaw VPS Lineup in Now Live!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "ServerHost has announced their new AI-focused VPS lineup.  Looking for a home for your Claw?  Check these out!\nThe post ServerHost's OpenCla...",
+      "url": "https://lowendbox.com/blog/serverhosts-openclaw-vps-lineup-in-now-live/",
+      "date": "2026-12-13T12:00:01.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-3",
+      "provider": "LowEndBox Community",
       "title": "Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over - Get a 2GB VPS for Only $12.88/YEAR!",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +205,7 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-4",
       "provider": "LowEndBox Community",
       "title": "&#8220;We Cannot Slow Down&#8221;: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future",
       "category": "Live Deal",
@@ -188,7 +222,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-5",
       "provider": "LowEndBox Community",
       "title": "Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany!",
       "category": "Live Deal",
@@ -205,7 +239,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-6",
       "provider": "LowEndBox Community",
       "title": "From Inside the Mad Scientist's Lab: Interview with Eric Yingling, CEO of Synteq (formerly Crunchbits)",
       "category": "Live Deal",
@@ -222,7 +256,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-7",
       "provider": "LowEndBox Community",
       "title": "YOUCH: Over Half of WordPress Sites Run on a PHP Version That's EOL in Three Weeks",
       "category": "Live Deal",
@@ -239,7 +273,7 @@
       "verified": false
     },
     {
-      "id": "leb-6",
+      "id": "leb-8",
       "provider": "LowEndBox Community",
       "title": "[BONUS CODE] Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE From RackNerd! Get a 1GB VPS for Only $21.99/YEAR!",
       "category": "Live Deal",
@@ -256,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-7",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "Notion Free-Tier Crybabies are Losing Their Minds",
       "category": "Live Deal",
@@ -273,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-8",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "The Resilience Ladder: Backups, Snapshots, DR, Shared Storage, HA - and When Each is Worth the Cost",
       "category": "Live Deal",
@@ -290,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-9",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY!  Big Bandwidth, Too!",
       "category": "Live Deal",
@@ -307,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-10",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "The NSA Says Move to Post-Quantum Cryptography NOW!  Update Your sshd_config ASAP!",
       "category": "Live Deal",
@@ -321,40 +355,6 @@
       "summary": "Has RSA-2048 been cracked?  No, but on December 2, 2026, the National Security Agency issued an unusually urgent advisory calling for an acc...",
       "url": "https://lowendbox.com/blog/the-nsa-says-move-to-post-quantum-cryptography-now-update-your-sshd_conf-asap/",
       "date": "2026-12-03T12:00:39.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-11",
-      "provider": "LowEndBox Community",
-      "title": "UGREEN DH2300 Review: Little NAS Unit That Delivers What It Promises",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "Recently I started to outgrow my Synology NAS.  I wanted to add some more storage and had some old 6TB WD Blacks hanging around, so I though...",
-      "url": "https://lowendbox.com/blog/ugreen-dh2300-review-little-nas-unit-that-delivers-what-it-promises/",
-      "date": "2026-12-02T12:00:53.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "[GIVEAWAY] RackNerd's Massive Christmas 2026 Giveaway Has Started! Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE! Get a 1GB VPS for Only $21.99/YEAR!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "Happy Holidays!  RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS system...",
-      "url": "https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/",
-      "date": "2026-12-01T12:00:01.000Z",
       "verified": false
     }
   ]
