@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:43:33.707Z",
+  "lastUpdated": "2026-12-23T04:56:50.077Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,23 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "raindog308's Greatest Hits: My Top Five Articles Since 2020",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Recently I was curious which of my posts here had been the most popular since I started writing back in 2020.\nThe post raindog308's Greatest...",
+      "url": "https://lowendbox.com/blog/raindog308s-greatest-hits-my-top-five-articles-since-2020/",
+      "date": "2026-12-22T12:00:35.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
       "title": "I've Been Playing D&#038;D Since 1979.  Here's Why I Like Safety Tools for Online Play",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +188,24 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-3",
+      "provider": "LowEndBox Community",
+      "title": "Power Your AI Agent Workloads with VPSPioneer in France and Türkiye!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Looking for a home for AI agents?  Check out VPSPioneer!\nThe post Power Your AI Agent Workloads with VPSPioneer in France and Türkiye! appea...",
+      "url": "https://lowendbox.com/blog/power-your-ai-agent-workloads-with-vpspioneer-in-france-and-turkiye/",
+      "date": "2026-12-20T12:00:46.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-4",
       "provider": "LowEndBox Community",
       "title": "Backup the World!  An Interview with Isaac Viera of Stored, an Innovative Backup and Storage Company That Was a Black Friday Star!",
       "category": "Live Deal",
@@ -188,7 +222,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-5",
       "provider": "LowEndBox Community",
       "title": "Hostodo has a VPS in Tampa, Las Vegas, and Detroit for Your High-Powered AI Needs!",
       "category": "Live Deal",
@@ -205,7 +239,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-6",
       "provider": "LowEndBox Community",
       "title": "I Disagree with Jarland from MXroute",
       "category": "Live Deal",
@@ -222,7 +256,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-7",
       "provider": "LowEndBox Community",
       "title": "[BONUS CODE] Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and MORE From RackNerd! Get a 1GB VPS for Only $21.99/YEAR!",
       "category": "Live Deal",
@@ -239,7 +273,7 @@
       "verified": false
     },
     {
-      "id": "leb-6",
+      "id": "leb-8",
       "provider": "LowEndBox Community",
       "title": "The SLA Math: What 99.9% Really Costs to Deliver, and Who Should Pay for It",
       "category": "Live Deal",
@@ -256,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-7",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "I Heard a Rumor About Godlike.Host - Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away!",
       "category": "Live Deal",
@@ -273,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-8",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "ServerHost's OpenClaw VPS Lineup in Now Live!",
       "category": "Live Deal",
@@ -290,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-9",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over - Get a 2GB VPS for Only $12.88/YEAR!",
       "category": "Live Deal",
@@ -307,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-10",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "&#8220;We Cannot Slow Down&#8221;: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future",
       "category": "Live Deal",
@@ -321,40 +355,6 @@
       "summary": "We were lucky to grab a few minutes with Matt Russell, CEO of CloudLinux.  You might recall our interview with Igor Seletskiy a few years ag...",
       "url": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
       "date": "2026-12-11T12:00:57.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-11",
-      "provider": "LowEndBox Community",
-      "title": "Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "A few weeks ago, LowEndTalk put out a call for providers selling GPU containers and AI-friendly VPSes to make themselves known.  We've recei...",
-      "url": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
-      "date": "2026-12-10T12:00:13.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "From Inside the Mad Scientist's Lab: Interview with Eric Yingling, CEO of Synteq (formerly Crunchbits)",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "You may know the name Crunchbits, but they're Synteq now and they are going strong.  From serverless infrastructure to GPU rentals to thier ...",
-      "url": "https://lowendbox.com/blog/from-inside-the-mad-scientists-lab-interview-with-eric-yingling-ceo-of-synteq-formerly-crunchbits/",
-      "date": "2026-12-09T12:00:58.000Z",
       "verified": false
     }
   ]
