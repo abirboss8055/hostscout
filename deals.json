@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T04:56:50.077Z",
+  "lastUpdated": "2026-12-24T05:02:16.214Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,40 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "Emmanuel &#8220;Manny&#8221; Vivar, CEO of HostDime, Arrested in Florida on Contempt of Court Charges",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Manny Vivar, CEO of HostDime, was arrested on Monday, December 21, 2026 in Orange County, Florida.  The arrest stems from a dispute with Nly...",
+      "url": "https://lowendbox.com/blog/emmanuel-manny-vivar-ceo-of-hostdime-arrested-in-florida-on-contempt-of-court-charges/",
+      "date": "2026-12-23T18:28:14.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
+      "title": "[BONUS CODE] Get a 1GB VPS for Only $21.99/YEAR from RackNerd, and Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and MORE!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "Happy Holidays!  RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS system...",
+      "url": "https://lowendbox.com/blog/bonus-code-get-a-1gb-vps-for-only-21-99-year-from-racknerd-and-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-more/",
+      "date": "2026-12-23T12:00:20.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-3",
+      "provider": "LowEndBox Community",
       "title": "raindog308's Greatest Hits: My Top Five Articles Since 2020",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +205,7 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-4",
       "provider": "LowEndBox Community",
       "title": "I've Been Playing D&#038;D Since 1979.  Here's Why I Like Safety Tools for Online Play",
       "category": "Live Deal",
@@ -188,7 +222,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-5",
       "provider": "LowEndBox Community",
       "title": "Power Your AI Agent Workloads with VPSPioneer in France and Türkiye!",
       "category": "Live Deal",
@@ -205,7 +239,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-6",
       "provider": "LowEndBox Community",
       "title": "Backup the World!  An Interview with Isaac Viera of Stored, an Innovative Backup and Storage Company That Was a Black Friday Star!",
       "category": "Live Deal",
@@ -222,7 +256,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-7",
       "provider": "LowEndBox Community",
       "title": "Hostodo has a VPS in Tampa, Las Vegas, and Detroit for Your High-Powered AI Needs!",
       "category": "Live Deal",
@@ -239,7 +273,7 @@
       "verified": false
     },
     {
-      "id": "leb-6",
+      "id": "leb-8",
       "provider": "LowEndBox Community",
       "title": "I Disagree with Jarland from MXroute",
       "category": "Live Deal",
@@ -256,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-7",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "[BONUS CODE] Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and MORE From RackNerd! Get a 1GB VPS for Only $21.99/YEAR!",
       "category": "Live Deal",
@@ -273,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-8",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "The SLA Math: What 99.9% Really Costs to Deliver, and Who Should Pay for It",
       "category": "Live Deal",
@@ -290,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-9",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "I Heard a Rumor About Godlike.Host - Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away!",
       "category": "Live Deal",
@@ -307,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-10",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "ServerHost's OpenClaw VPS Lineup in Now Live!",
       "category": "Live Deal",
@@ -321,40 +355,6 @@
       "summary": "ServerHost has announced their new AI-focused VPS lineup.  Looking for a home for your Claw?  Check these out!\nThe post ServerHost's OpenCla...",
       "url": "https://lowendbox.com/blog/serverhosts-openclaw-vps-lineup-in-now-live/",
       "date": "2026-12-13T12:00:01.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-11",
-      "provider": "LowEndBox Community",
-      "title": "Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over - Get a 2GB VPS for Only $12.88/YEAR!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "I guess the guys over at DediRock are not watching their calendars closely, because I got an email this week with an amazing deal!\nThe post ...",
-      "url": "https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/",
-      "date": "2026-12-12T12:00:32.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "&#8220;We Cannot Slow Down&#8221;: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "We were lucky to grab a few minutes with Matt Russell, CEO of CloudLinux.  You might recall our interview with Igor Seletskiy a few years ag...",
-      "url": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
-      "date": "2026-12-11T12:00:57.000Z",
       "verified": false
     }
   ]
