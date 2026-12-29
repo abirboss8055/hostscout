@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:58:11.108Z",
+  "lastUpdated": "2026-12-29T06:05:19.352Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,23 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "Lock Down Your Synology: A 15-Point Security Checklist Before Ransomware Ruins Your Day",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "A Synology NAS is a wonderful piece of technology, and I have a couple at home.  I use mine as pure file servers, but some people use a vari...",
+      "url": "https://lowendbox.com/blog/lock-down-your-synology-a-15-point-security-checklist-before-ransomware-ruins-your-day/",
+      "date": "2026-12-28T12:00:19.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
       "title": "The raindog308 Interview: An Update After Six Years!",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +188,7 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-3",
       "provider": "LowEndBox Community",
       "title": "Let's Try Out NameCrane's New Cranes: Cheap, Durable Storage",
       "category": "Live Deal",
@@ -188,7 +205,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-4",
       "provider": "LowEndBox Community",
       "title": "Merry Christmas from LowEndBox!",
       "category": "Live Deal",
@@ -205,7 +222,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-5",
       "provider": "LowEndBox Community",
       "title": "Santa Claus Has Had Enough: Die Hard Is a Christmas Movie",
       "category": "Live Deal",
@@ -222,7 +239,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-6",
       "provider": "LowEndBox Community",
       "title": "Emmanuel &#8220;Manny&#8221; Vivar, CEO of HostDime, Arrested in Florida on Contempt of Court Charges",
       "category": "Live Deal",
@@ -239,7 +256,7 @@
       "verified": false
     },
     {
-      "id": "leb-6",
+      "id": "leb-7",
       "provider": "LowEndBox Community",
       "title": "[BONUS CODE] Get a 1GB VPS for Only $21.99/YEAR from RackNerd, and Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and MORE!",
       "category": "Live Deal",
@@ -256,7 +273,7 @@
       "verified": false
     },
     {
-      "id": "leb-7",
+      "id": "leb-8",
       "provider": "LowEndBox Community",
       "title": "raindog308's Greatest Hits: My Top Five Articles Since 2020",
       "category": "Live Deal",
@@ -273,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-8",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "I've Been Playing D&#038;D Since 1979.  Here's Why I Like Safety Tools for Online Play",
       "category": "Live Deal",
@@ -290,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-9",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "Power Your AI Agent Workloads with VPSPioneer in France and Türkiye!",
       "category": "Live Deal",
@@ -307,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-10",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "Backup the World!  An Interview with Isaac Viera of Stored, an Innovative Backup and Storage Company That Was a Black Friday Star!",
       "category": "Live Deal",
@@ -324,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-11",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "Hostodo has a VPS in Tampa, Las Vegas, and Detroit for Your High-Powered AI Needs!",
       "category": "Live Deal",
@@ -338,23 +355,6 @@
       "summary": "If you're looking for a VPS to power your AI workloads, then Hostodo is worth close examination.  Check out their standalone or capacity off...",
       "url": "https://lowendbox.com/blog/hostodo-has-a-vps-in-tampa-las-vegas-and-detroit-for-your-high-powered-ai-needs/",
       "date": "2026-12-18T12:00:15.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "I Disagree with Jarland from MXroute",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "Jar of MXroute wrote a blog post on communicating.  I completely disagree with it.\nThe post I Disagree with Jarland from MXroute appeared fi...",
-      "url": "https://lowendbox.com/blog/i-disagree-with-jarland-from-mxroute/",
-      "date": "2026-12-17T12:00:44.000Z",
       "verified": false
     }
   ]
