@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T05:09:29.475Z",
+  "lastUpdated": "2026-12-31T05:13:16.560Z",
   "totalCount": 21,
   "items": [
     {
@@ -156,6 +156,23 @@
     {
       "id": "leb-1",
       "provider": "LowEndBox Community",
+      "title": "How'd We Do On Our 2026 Predictions?  And a Fresh Batch for 2027!",
+      "category": "Live Deal",
+      "price": "See Offer",
+      "discount": "Community Deal",
+      "coupon": null,
+      "specs": [
+        "VPS / Hosting",
+        "Auto-Fetched"
+      ],
+      "summary": "It's that time of year!  Last year I broke out my crystal ball and peer out to see what would come in 2026.  Let's see how I did, and take a...",
+      "url": "https://lowendbox.com/blog/howd-we-do-on-our-2026-predictions-and-a-fresh-batch-for-2027/",
+      "date": "2026-12-30T12:00:53.000Z",
+      "verified": false
+    },
+    {
+      "id": "leb-2",
+      "provider": "LowEndBox Community",
       "title": "So Did Your RAM Price Prediction Come True?",
       "category": "Live Deal",
       "price": "See Offer",
@@ -171,7 +188,7 @@
       "verified": false
     },
     {
-      "id": "leb-2",
+      "id": "leb-3",
       "provider": "LowEndBox Community",
       "title": "Lock Down Your Synology: A 15-Point Security Checklist Before Ransomware Ruins Your Day",
       "category": "Live Deal",
@@ -188,7 +205,7 @@
       "verified": false
     },
     {
-      "id": "leb-3",
+      "id": "leb-4",
       "provider": "LowEndBox Community",
       "title": "The raindog308 Interview: An Update After Six Years!",
       "category": "Live Deal",
@@ -205,7 +222,7 @@
       "verified": false
     },
     {
-      "id": "leb-4",
+      "id": "leb-5",
       "provider": "LowEndBox Community",
       "title": "Let's Try Out NameCrane's New Cranes: Cheap, Durable Storage",
       "category": "Live Deal",
@@ -222,7 +239,7 @@
       "verified": false
     },
     {
-      "id": "leb-5",
+      "id": "leb-6",
       "provider": "LowEndBox Community",
       "title": "Merry Christmas from LowEndBox!",
       "category": "Live Deal",
@@ -239,7 +256,7 @@
       "verified": false
     },
     {
-      "id": "leb-6",
+      "id": "leb-7",
       "provider": "LowEndBox Community",
       "title": "Santa Claus Has Had Enough: Die Hard Is a Christmas Movie",
       "category": "Live Deal",
@@ -256,7 +273,7 @@
       "verified": false
     },
     {
-      "id": "leb-7",
+      "id": "leb-8",
       "provider": "LowEndBox Community",
       "title": "Emmanuel &#8220;Manny&#8221; Vivar, CEO of HostDime, Arrested in Florida on Contempt of Court Charges",
       "category": "Live Deal",
@@ -273,7 +290,7 @@
       "verified": false
     },
     {
-      "id": "leb-8",
+      "id": "leb-9",
       "provider": "LowEndBox Community",
       "title": "[BONUS CODE] Get a 1GB VPS for Only $21.99/YEAR from RackNerd, and Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and MORE!",
       "category": "Live Deal",
@@ -290,7 +307,7 @@
       "verified": false
     },
     {
-      "id": "leb-9",
+      "id": "leb-10",
       "provider": "LowEndBox Community",
       "title": "raindog308's Greatest Hits: My Top Five Articles Since 2020",
       "category": "Live Deal",
@@ -307,7 +324,7 @@
       "verified": false
     },
     {
-      "id": "leb-10",
+      "id": "leb-11",
       "provider": "LowEndBox Community",
       "title": "I've Been Playing D&#038;D Since 1979.  Here's Why I Like Safety Tools for Online Play",
       "category": "Live Deal",
@@ -324,7 +341,7 @@
       "verified": false
     },
     {
-      "id": "leb-11",
+      "id": "leb-12",
       "provider": "LowEndBox Community",
       "title": "Power Your AI Agent Workloads with VPSPioneer in France and Türkiye!",
       "category": "Live Deal",
@@ -338,23 +355,6 @@
       "summary": "Looking for a home for AI agents?  Check out VPSPioneer!\nThe post Power Your AI Agent Workloads with VPSPioneer in France and Türkiye! appea...",
       "url": "https://lowendbox.com/blog/power-your-ai-agent-workloads-with-vpspioneer-in-france-and-turkiye/",
       "date": "2026-12-20T12:00:46.000Z",
-      "verified": false
-    },
-    {
-      "id": "leb-12",
-      "provider": "LowEndBox Community",
-      "title": "Backup the World!  An Interview with Isaac Viera of Stored, an Innovative Backup and Storage Company That Was a Black Friday Star!",
-      "category": "Live Deal",
-      "price": "See Offer",
-      "discount": "Community Deal",
-      "coupon": null,
-      "specs": [
-        "VPS / Hosting",
-        "Auto-Fetched"
-      ],
-      "summary": "On Black Friday, I was chilling in the MegaThread when I saw an offer go back for tape storage.  Whaaaaaa?   I was immediately fascinated by...",
-      "url": "https://lowendbox.com/blog/backup-the-world-an-interview-with-isaac-viera-of-stored-an-innovative-backup-and-storage-company-that-was-a-black-friday-star/",
-      "date": "2026-12-19T12:00:21.000Z",
       "verified": false
     }
   ]
